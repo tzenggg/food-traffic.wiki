@@ -6,15 +6,15 @@ Welcome to the food-traffic wiki!
     * [Experience] As a person who desires to help out others to avoid long lines, a user will walk into a random restaurant and open the app to check in, increasing the number of check ins at that restaurant. I want the app to be similar to an app like Waze, an app that utilizes user interaction to detect accidents and traffic. 
   * [Technical](#technical)
     * [Screens] Login Screen, Search Bar and Recommendations, Restaurant + GPS + Check in Bar + Graph with hourly checkins
-    * [External services] (maybe) Yelp API
+    * [External services] Yelp API
     * [Views, View Controllers, and other Classes](#Views-View-Controllers-and-other-Classes) LoginViewController, Home View Controller, View Controller for Restaurant 
   * [MVP Milestones](#mvp-milestones)
-    * [Week 1](#week-1) login page to create users ; set up table cells for list of restaurants ; check in button and saving to database 
-    * [Week 2](#week-2) wrap up of checkin button and saving to database ; start graph of checkins of last 24 hours (hourly timepoints)
-    * [Week 3](#week-3) finished with graph
-    * [Week 4](#week-4) geolocation based restaurant finding and checkin
-    * [Week 5](#week-5) brush over everything
-    * [Week 6](#week-6) clean up UI 
+    * [Week 1](#week-1) login page to create users ; set up table cells for list of restaurants ; check in button and saving to database ; 
+    * [Week 2](#week-2) graph of checkins of last 24 hours (hourly timepoints)
+    * [Week 3](#week-3) geolocation based restaurant finding and checkin
+    * [Week 4](#week-4) geolocation based restaurant finding and checkin ; filter list based on type of business/restaurant
+    * [Week 5](#week-5) offer alternatives (nearby locations with popularity based of # of reviews)
+    * [Week 6](#week-6) clean up UI ; find category ; put up on app store
 
 ---
 
