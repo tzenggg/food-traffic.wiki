@@ -9,8 +9,8 @@ Welcome to the food-traffic wiki!
     * [External services] Yelp API
     * [Views, View Controllers, and other Classes](#Views-View-Controllers-and-other-Classes) LoginViewController, Home View Controller, View Controller for Restaurant 
   * [MVP Milestones](#mvp-milestones)
-    * [Week 1](#week-1) login page to create users ; set up table cells for list of restaurants ; check in button and saving to database 
-    * [Week 2](#week-2) graph of checkins of last 24 hours (hourly timepoints)
+    * [Week 1](#week-1) login page to create users ; set up table cells for list of restaurants ; added api calls and parsed json to receive businesses
+    * [Week 2](#week-2) finish up view controllers and storyboards - add in logic 
     * [Week 3](#week-3) geolocation based restaurant finding and checkin
     * [Week 4](#week-4) geolocation based restaurant finding and checkin ; filter list based on type of business/restaurant
     * [Week 5](#week-5) offer alternatives (nearby locations with popularity based of # of reviews) ; deal with icons
